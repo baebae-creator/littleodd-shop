@@ -186,6 +186,41 @@ vercel deploy dist --prod --yes --project littleodd-shop --scope bae-d633 --toke
 
 ---
 
+## 배포 · 검증 기록 (2026-12-20)
+
+- 공개 URL: **https://baebae-creator.github.io/littleodd-shop/** (HTTPS 200)
+- GitHub Pages: `main` 브랜치 / `docs` 폴더, 2026-12-20 22:28 KST 설정 → 빌드 완료, 전 자산 200
+  (index.html, assets/*.js, assets/*.css, favicon, 상품·룩북·배너·OG 이미지)
+- 저장소 생성·Pages 설정 메모: Pickle GitHub 연결 토큰에는 저장소 생성(`createRepository`)·Pages API 권한이 없어(403 `Resource not accessible by integration`),
+  저장소 `baebae-creator/littleodd-shop` 생성과 Pages 설정은 브라우저(github.com 로그인 세션)의 GitHub UI에서 진행했습니다.
+  이후 수정 배포는 `docs/`에 빌드본을 복사해 `main`에 push만 하면 Pages가 자동 재빌드합니다.
+- Vercel: 워크스페이스 토큰(`.secrets/vercel-token`, 2026-12-12 만료)이 무효라 GitHub Pages로 배포했습니다.
+
+### 실 배포 URL 검증 결과
+
+| 항목 | 결과 |
+|---|---|
+| 이미지 로딩 (데스크톱 1440 · 모바일 390) | **17 / 17 로드, broken 0** (상품 9 + 디테일 6 + 배너 + OG + 룩북 6 = 전 이미지 로컬 파일) |
+| 브라우저 콘솔 에러 · 실패 요청 | 0 · 0 (데스크톱·모바일 모두) |
+| 모바일 가로 오버플로 | 0 (`scrollWidth 390 == clientWidth 390`), 카테고리 바 5개 한 줄에 표시 |
+| 상품 카드 → 상세 모달 | 열림 확인 · hash `#/object/stainless-holder-glass` 로 변경 · 닫으면 hash 제거 |
+| 상세 모달 CTA | `<a href="https://smartstore.naver.com/youngdarry" target="_blank">` 확인 |
+| 배송 안내 | 국내 3~4일 내 도착 / 해외 별도 문의·7~14일 구분 표시 |
+| 카테고리 필터 | `FABRIC` → 1건 "패브릭 셀렉션", `CERAMIC` → 2건, `GLASSWARE` → 2건 |
+| 검색 오버레이 | '린넨' 2건 · '글라스' 2건 · '백조' 1건 · 없는 단어 → 빈 결과 안내. 결과 클릭 시 상세 모달 진입 |
+| 관심 리스트 드로어 | 담기(헤더 카운터 1 → 합계 ₩26,000) · 빼기 → 빈 상태 · localStorage 유지 |
+| 룩북 | 6컷 그리드, 컷 클릭 시 해당 상품 상세로 이동 |
+
+### 스크린샷 (실 배포 URL 캡처)
+
+- `screenshots/deployed-browser-tool/` — `browser_navigate` + `browser_screenshot` 실캡처 (데스크톱)
+  - `desktop-01-hero.png` · `desktop-02-product-modal.png` · `desktop-03-search.png` · `desktop-04-wishlist-drawer.png`
+- `screenshots/deployed/` — 실 배포 URL을 1440×950 데스크톱 / 390×844 모바일(iPhone DPR 2)로 캡처
+  - 데스크톱: `desktop-00-fullpage.png`, `desktop-01-hero.png` … `desktop-12-search-empty.png`
+  - 모바일: `mobile-00-fullpage.png`, `mobile-01-hero.png` … `mobile-11-wishlist.png`
+
+---
+
 ## 남은 것 (실서비스 전)
 
 - 스마트스토어 실제 등록 상품의 사진·가격·URL 로 `data/products.json` 교체 (`purchase.url` 포함)
