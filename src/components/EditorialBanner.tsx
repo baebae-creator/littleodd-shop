@@ -12,7 +12,7 @@ export default function EditorialBanner() {
       <div className="editorial-panel">
         <div className="editorial-index">{site.editorial.index}</div>
         <div className="editorial-copy">
-          <p className="eyebrow eyebrow--light">{site.editorial.eyebrow}</p>
+          <p className="eyebrow">{site.editorial.eyebrow}</p>
           <h2 className="editorial-title">
             {lines.map((line) => (
               <span key={line}>{line}</span>

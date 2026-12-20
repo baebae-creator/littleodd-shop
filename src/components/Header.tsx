@@ -29,6 +29,15 @@ export default function Header({
         </nav>
 
         <a className="brand" href="#top" aria-label={`${site.brand.name} 맨 위로`}>
+          <svg className="brand-doodle" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 1.8 C12.9 6.4 14.4 8.4 19.6 9.6 C14.6 10.9 13 12.6 12 21.8 C11.1 13 9.5 11 1.6 9.7 C9.3 8.5 11 6.2 12 1.8 Z"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.7"
+              strokeLinejoin="round"
+            />
+          </svg>
           <span className="brand-name">{site.brand.name}</span>
           {site.brand.mark && <span className="brand-mark">{site.brand.mark}</span>}
         </a>

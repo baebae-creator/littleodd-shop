@@ -10,7 +10,7 @@ export default function Footer({ onSelectCategory }: FooterProps) {
     <footer className="site-footer" id="about">
       <div className="footer-top">
         <div className="footer-brand">
-          <p className="eyebrow eyebrow--light">ABOUT</p>
+          <p className="eyebrow">ABOUT</p>
           <p className="footer-brand-name">{site.brand.name}</p>
           <p className="footer-tagline">{site.tagline}</p>
           <p className="footer-about">{site.footer.about}</p>
