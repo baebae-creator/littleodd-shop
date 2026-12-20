@@ -214,6 +214,7 @@ vercel deploy dist --prod --yes --project littleodd-shop --scope bae-d633 --toke
 | 이미지 로딩 (데스크톱 1440 · 모바일 390) | **17 / 17 로드, broken 0** (상품 9 + 디테일 6 + 배너 + OG + 룩북 6 = 전 이미지 로컬 파일) |
 | 브라우저 콘솔 에러 · 실패 요청 | 0 · 0 (데스크톱·모바일 모두) |
 | 모바일 가로 오버플로 | 0 (`scrollWidth 390 == clientWidth 390`), 카테고리 바 5개 한 줄에 표시 |
+| 그리드 | 데스크톱(1440) **4열** / 모바일(390) **2열** (computed `gridTemplateColumns` 기준) |
 | 상품 카드 → 상세 모달 | 열림 확인 · hash `#/object/stainless-holder-glass` 로 변경 · 닫으면 hash 제거 |
 | 상세 모달 CTA | `<a href="https://smartstore.naver.com/youngdarry" target="_blank">` 확인 |
 | 배송 안내 | 국내 3~4일 내 도착 / 해외 별도 문의·7~14일 구분 표시 |
@@ -224,11 +225,12 @@ vercel deploy dist --prod --yes --project littleodd-shop --scope bae-d633 --toke
 
 ### 스크린샷 (실 배포 URL 캡처)
 
-- `screenshots/deployed-browser-tool/` — `browser_navigate` + `browser_screenshot` 실캡처 (데스크톱)
-  - `desktop-01-hero.png` · `desktop-02-product-modal.png` · `desktop-03-search.png` · `desktop-04-wishlist-drawer.png`
-- `screenshots/deployed/` — 실 배포 URL을 1440×950 데스크톱 / 390×844 모바일(iPhone DPR 2)로 캡처
+- `screenshots/deployed-browser-tool/` — `browser_navigate` + `browser_screenshot` 실캡처 (데스크톱, 최종 디자인)
+  - `desktop-01-hero.png` · `desktop-02-grid.png` · `desktop-03-product-modal.png`
+- `screenshots/deployed/` — 실 배포 URL을 1440×950 데스크톱 / 390×844 모바일(iPhone DPR 2)로 캡처 (최종 디자인)
   - 데스크톱: `desktop-00-fullpage.png`, `desktop-01-hero.png` … `desktop-12-search-empty.png`
   - 모바일: `mobile-00-fullpage.png`, `mobile-01-hero.png` … `mobile-11-wishlist.png`
+- 최종 반영 커밋: `139d60b` (화이트 미니멀 + 손글씨 워드마크 + 4/2열 그리드) — 반영 후 Pages 재빌드(약 30초) 후 위 검증을 다시 돌려 통과했습니다.
 
 ---
 
