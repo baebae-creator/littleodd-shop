@@ -181,7 +181,8 @@ vercel deploy dist --prod --yes --project littleodd-shop --scope bae-d633 --toke
 | 07 테라코타 화병 | Pexels #8419716 (Pexels License) |
 | 08 백조 빈티지 행거 | Pixabay #1473756 — Peggy_Marco (Pixabay Content License) |
 | 09 빈티지 린넨 러너 | Pexels #32795036 (Pexels License) |
-| 히어로 / 에디토리얼 배너 | Pexels #4207788 (Pexels License) |
+| 히어로 (`images/hero.jpg`) | Pexels #4207788 (Pexels License) |
+| 에디토리얼 배너 (`images/editorial-banner.jpg`) | Pexels #6956504 (Pexels License) |
 | 룩북 6컷 · 디테일 컷 | 위 상품 이미지의 정사각/확대 크롭 |
 
 ---

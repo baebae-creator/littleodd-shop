@@ -72,7 +72,7 @@ export const site = {
     display: 'Quiet objects,\noddly collected.',
     /** 히어로 본문 */
     body: '고재의 선반과 ODOC의 매거진 사이. 매일 쓰는 물건이지만 어딘가 조금 낯선, 작은 오브제를 골라 모았습니다. 오늘 주문하면 3~4일 안에 문 앞에 도착해요.',
-    image: 'images/editorial-banner.jpg',
+    image: 'images/hero.jpg',
     imageCaption: 'Photo — Weekly Selection, No. 01',
   },
 
