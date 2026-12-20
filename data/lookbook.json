@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "title": "INSTAGRAM LOOKBOOK",
+    "handle": "@littleodd.shop",
+    "note": "인스타 룩북 그리드. image는 public 기준 경로, slug는 연결된 상품(data/products.json)입니다."
+  },
+  "posts": [
+    {
+      "image": "images/lookbook/lookbook-1.jpg",
+      "slug": "mother-of-pearl-shaker",
+      "caption": "빛에 따라 회색을 바꾸는 자개 한 조각.",
+      "tag": "No.04"
+    },
+    {
+      "image": "images/lookbook/lookbook-2.jpg",
+      "slug": "bubble-glass",
+      "caption": "창가에 두 잔, 오후 세 시의 기포.",
+      "tag": "No.02"
+    },
+    {
+      "image": "images/lookbook/lookbook-3.jpg",
+      "slug": "terracotta-vase",
+      "caption": "볕에 바랜 흙빛, 창가의 화병.",
+      "tag": "No.07"
+    },
+    {
+      "image": "images/lookbook/lookbook-4.jpg",
+      "slug": "swan-vintage-hanger",
+      "caption": "벽면이 그림이 되는 자리.",
+      "tag": "No.08"
+    },
+    {
+      "image": "images/lookbook/lookbook-5.jpg",
+      "slug": "stainless-holder-glass",
+      "caption": "스틸과 유리가 만나는 얇은 허리.",
+      "tag": "No.01"
+    },
+    {
+      "image": "images/lookbook/lookbook-6.jpg",
+      "slug": "shell-spoon-rest",
+      "caption": "식탁 위 작은 조개 한 점.",
+      "tag": "No.03"
+    }
+  ]
+}
